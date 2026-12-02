@@ -1,0 +1,11 @@
+# Optional CUDA inference environment, Python 3.12 recommended.
+kvpress @ git+https://github.com/NVIDIA/kvpress.git@6d965557a5b9f0201a2301b23c454473dd681d0d
+torch==2.11.0
+transformers==4.57.6
+tokenizers==0.22.2
+huggingface-hub==0.36.2
+datasets==4.8.4
+cachetools==5.5.2
+fire==0.6.0
+termcolor==3.3.0
+standard-pipes==3.13.0; python_version >= '3.13'

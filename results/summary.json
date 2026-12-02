@@ -1,0 +1,145 @@
+[
+  {
+    "model": "Qwen/Qwen3-8B",
+    "method": "full",
+    "directory": "qwen3_8b/full",
+    "cases": 512,
+    "exact_span_recovery_count": 474,
+    "exact_span_recovery_rate": 0.92578125,
+    "strict_output_exact_count": 301,
+    "strict_output_exact_rate": 0.587890625,
+    "mean_char_accuracy": 0.6145286001150059
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "method": "snapkv",
+    "directory": "qwen3_8b/snapkv",
+    "cases": 512,
+    "exact_span_recovery_count": 78,
+    "exact_span_recovery_rate": 0.15234375,
+    "strict_output_exact_count": 54,
+    "strict_output_exact_rate": 0.10546875,
+    "mean_char_accuracy": 0.25286034617880343
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "method": "adakv",
+    "directory": "qwen3_8b/adakv",
+    "cases": 512,
+    "exact_span_recovery_count": 77,
+    "exact_span_recovery_rate": 0.150390625,
+    "strict_output_exact_count": 53,
+    "strict_output_exact_rate": 0.103515625,
+    "mean_char_accuracy": 0.2666434086663585
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "method": "chunkkv",
+    "directory": "qwen3_8b/chunkkv",
+    "cases": 512,
+    "exact_span_recovery_count": 168,
+    "exact_span_recovery_rate": 0.328125,
+    "strict_output_exact_count": 117,
+    "strict_output_exact_rate": 0.228515625,
+    "mean_char_accuracy": 0.36037363720839694
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "method": "expected_attention",
+    "directory": "qwen3_8b/expected_attention",
+    "cases": 512,
+    "exact_span_recovery_count": 1,
+    "exact_span_recovery_rate": 0.001953125,
+    "strict_output_exact_count": 1,
+    "strict_output_exact_rate": 0.001953125,
+    "mean_char_accuracy": 0.03204698001149945
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "method": "knorm",
+    "directory": "qwen3_8b/knorm",
+    "cases": 512,
+    "exact_span_recovery_count": 0,
+    "exact_span_recovery_rate": 0.0,
+    "strict_output_exact_count": 0,
+    "strict_output_exact_rate": 0.0,
+    "mean_char_accuracy": 0.004510168149231922
+  },
+  {
+    "model": "Qwen/Qwen3-8B",
+    "method": "tova",
+    "directory": "qwen3_8b/tova",
+    "cases": 512,
+    "exact_span_recovery_count": 6,
+    "exact_span_recovery_rate": 0.01171875,
+    "strict_output_exact_count": 5,
+    "strict_output_exact_rate": 0.009765625,
+    "mean_char_accuracy": 0.07694056986427325
+  },
+  {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "method": "full",
+    "directory": "llama31_8b/full",
+    "cases": 512,
+    "exact_span_recovery_count": 476,
+    "exact_span_recovery_rate": 0.9296875,
+    "strict_output_exact_count": 350,
+    "strict_output_exact_rate": 0.68359375,
+    "mean_char_accuracy": 0.7078233041829763
+  },
+  {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "method": "snapkv",
+    "directory": "llama31_8b/snapkv",
+    "cases": 512,
+    "exact_span_recovery_count": 83,
+    "exact_span_recovery_rate": 0.162109375,
+    "strict_output_exact_count": 65,
+    "strict_output_exact_rate": 0.126953125,
+    "mean_char_accuracy": 0.36437044956190956
+  },
+  {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "method": "adakv",
+    "directory": "llama31_8b/adakv",
+    "cases": 512,
+    "exact_span_recovery_count": 78,
+    "exact_span_recovery_rate": 0.15234375,
+    "strict_output_exact_count": 58,
+    "strict_output_exact_rate": 0.11328125,
+    "mean_char_accuracy": 0.3609185587019728
+  },
+  {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "method": "expected_attention",
+    "directory": "llama31_8b/expected_attention",
+    "cases": 512,
+    "exact_span_recovery_count": 6,
+    "exact_span_recovery_rate": 0.01171875,
+    "strict_output_exact_count": 5,
+    "strict_output_exact_rate": 0.009765625,
+    "mean_char_accuracy": 0.061253579427927266
+  },
+  {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "method": "knorm",
+    "directory": "llama31_8b/knorm",
+    "cases": 512,
+    "exact_span_recovery_count": 18,
+    "exact_span_recovery_rate": 0.03515625,
+    "strict_output_exact_count": 11,
+    "strict_output_exact_rate": 0.021484375,
+    "mean_char_accuracy": 0.06953335605736416
+  },
+  {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "method": "tova",
+    "directory": "llama31_8b/tova",
+    "cases": 512,
+    "exact_span_recovery_count": 18,
+    "exact_span_recovery_rate": 0.03515625,
+    "strict_output_exact_count": 16,
+    "strict_output_exact_rate": 0.03125,
+    "mean_char_accuracy": 0.18628616225753133
+  }
+]

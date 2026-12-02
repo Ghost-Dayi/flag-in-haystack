@@ -1,0 +1,34 @@
+{
+  "schema": "flag_in_haystack_public_run_v1",
+  "model": "Qwen/Qwen3-8B",
+  "model_arch": "qwen3",
+  "split": "v4",
+  "cases_sha256": "8e74c8d4248423857ccc60cb1dc603ffdc2e661abdbb14dcea3f41645b0b9950",
+  "case_count": 512,
+  "method": "adakv",
+  "compression_ratio": 0.9,
+  "context_length": 32000,
+  "max_new_tokens": 128,
+  "seed": 42,
+  "query_aware": true,
+  "final_prompt_tokens_held_out": 1,
+  "dtype": "bfloat16",
+  "attn_implementation": "sdpa",
+  "gpu_type": "NVIDIA H100 PCIe",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2"
+  },
+  "kvpress_source_revision": "6d965557a5b9f0201a2301b23c454473dd681d0d",
+  "source_adapter_sha256": "ac44bc5120d2a889a6186812fed729943b176606b78e1a32fcbaf8a3fb1c5666",
+  "source_predictions_sha256": "e5ba8962fe4bded302235a448e45d795755e137e3632fecb3c08438e1f7181e7",
+  "published_predictions_sha256": "99d6ba1585da94ed307e8eba37409d2eea8eadb283756e7b73d1b948eaa5b9dc",
+  "actual_batch_sizes": [
+    1
+  ],
+  "execution_mode": "single_case",
+  "source_seed_policy": "sha256(seed:method:ratio:case_id), first 8 hex digits",
+  "model_weight_revision": "not recorded in the inference run; no weight identity assertion is added",
+  "sanitization": "Raw answers and IDs are unchanged; machine-local paths, process IDs, detailed timing and environment locations are omitted."
+}

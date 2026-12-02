@@ -1,0 +1,39 @@
+{
+  "schema": "flag_in_haystack_public_run_v1",
+  "model": "Qwen/Qwen3-8B",
+  "model_arch": "qwen3",
+  "split": "v4",
+  "cases_sha256": "8e74c8d4248423857ccc60cb1dc603ffdc2e661abdbb14dcea3f41645b0b9950",
+  "case_count": 512,
+  "method": "knorm",
+  "compression_ratio": 0.9,
+  "context_length": 32000,
+  "max_new_tokens": 128,
+  "seed": 42,
+  "query_aware": true,
+  "final_prompt_tokens_held_out": 1,
+  "dtype": "bfloat16",
+  "attn_implementation": "sdpa",
+  "gpu_type": "NVIDIA A100-SXM4-40GB",
+  "versions": {
+    "torch": "2.11.0",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2"
+  },
+  "kvpress_source_revision": "6d965557a5b9f0201a2301b23c454473dd681d0d",
+  "source_adapter_sha256": "4937ffcade75ce709fafc47f7efbc674352acdf51f64698223eba46c1707c39e",
+  "source_predictions_sha256": "5fb1de745a8ff4c89685b702e5e91195b067c03438425732d9c2cbf18cb9bfab",
+  "published_predictions_sha256": "9975ca4bb5a2ba561f9b5791b38efa3a9c146a784f6587a4309e077acec73120",
+  "actual_batch_sizes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "execution_mode": "equal_length_batches",
+  "source_seed_policy": "sha256(seed:method:ratio:comma-separated case IDs), first 8 hex digits; grouping/OOM splitting affects draws",
+  "model_weight_revision": "not recorded in the inference run; no weight identity assertion is added",
+  "sanitization": "Raw answers and IDs are unchanged; machine-local paths, process IDs, detailed timing and environment locations are omitted.",
+  "batch_cap": 4,
+  "source_batch_decoder_sha256": "c3faf1ce7eccc43ed7695ef9353a16b1f40708430080a2bf48ac054583a39fcf"
+}

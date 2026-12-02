@@ -1,0 +1,150 @@
+{
+  "schema": "flag_in_haystack_reference_snapshot_v1",
+  "snapshot_date": "2026-12-02",
+  "split": "v4",
+  "cases_per_run": 512,
+  "runs": [
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "full",
+      "directory": "qwen3_8b/full"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "snapkv",
+      "directory": "qwen3_8b/snapkv"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "adakv",
+      "directory": "qwen3_8b/adakv"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "chunkkv",
+      "directory": "qwen3_8b/chunkkv"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "expected_attention",
+      "directory": "qwen3_8b/expected_attention"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "knorm",
+      "directory": "qwen3_8b/knorm"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "tova",
+      "directory": "qwen3_8b/tova"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "full",
+      "directory": "llama31_8b/full"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "snapkv",
+      "directory": "llama31_8b/snapkv"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "adakv",
+      "directory": "llama31_8b/adakv"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "expected_attention",
+      "directory": "llama31_8b/expected_attention"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "knorm",
+      "directory": "llama31_8b/knorm"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "tova",
+      "directory": "llama31_8b/tova"
+    }
+  ],
+  "omitted": [
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "streaming_llm",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "random",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "pyramidkv",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "lagkv",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "keydiff",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "compactor",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "method": "leverage",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "chunkkv",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "streaming_llm",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "random",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "pyramidkv",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "lagkv",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "keydiff",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "compactor",
+      "reason": "no completed full-split artifact at snapshot"
+    },
+    {
+      "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+      "method": "leverage",
+      "reason": "no completed full-split artifact at snapshot"
+    }
+  ]
+}

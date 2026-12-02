@@ -1,0 +1,13 @@
+Flag-in-Haystack data
+Copyright (c) 2026 The Flag-in-Haystack Authors
+
+The benchmark-owned data files under data/ (cases, manifests, prompt receipts,
+and the prose carrier manifest), and the reference prediction/score/configuration
+JSON/JSONL files under results/, are licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+    Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+This license does not cover the third-party prose essays referenced by
+data/prose_carrier_manifest.json, which are not distributed with this dataset.

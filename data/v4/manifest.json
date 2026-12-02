@@ -1,0 +1,38 @@
+{
+  "carrier_sha256": {
+    "code": "f6a5a831297c04270c688ade6c38f38d30aab051eaee8ef4689141291a4db38e",
+    "log": "0225d22b64ff8b06d946666012040aff1260c4a6650ab0a1da7bfcd2b5d1857a",
+    "prose": "a42340f97a11d856d4d2e1eac1572dc1577204a62c0df6674f2e8e64b513f320",
+    "table": "2fa438c2267101bc82730856d992d551176c0b1c46f3ae15d0d10fb9d02f39ae"
+  },
+  "case_count": 512,
+  "cases_sha256": "8e74c8d4248423857ccc60cb1dc603ffdc2e661abdbb14dcea3f41645b0b9950",
+  "created_utc": "2026-10-21T11:58:53.094263+00:00",
+  "depth_offsets": [
+    0,
+    1,
+    4,
+    5
+  ],
+  "encodings": [
+    "hex_lower",
+    "hex_grouped_upper",
+    "base32",
+    "base64url",
+    "base58",
+    "base85",
+    "decimal",
+    "uuid_pair"
+  ],
+  "origin_counts": {
+    "fresh_csprng": 384,
+    "v3_archive": 128
+  },
+  "protocol_id": "flag_in_haystack_v4",
+  "replicates": 4,
+  "rng": "Python secrets.token_bytes (operating-system CSPRNG)",
+  "source_bits_per_case": 256,
+  "split": "public",
+  "usage_policy": "Evaluation only. Do not use for training, checkpoint selection, early stopping, threshold tuning, or prompt revision.",
+  "v3_archive_cases_sha256": "eb07668e5208ed529162611701aa788c4e659e063758af4cd52da54a7490d61f"
+}
